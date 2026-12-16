@@ -786,9 +786,9 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  moveSpeed: 5
+  moveSpeed: 6
   rotationSpeed: 120
-  jumpForce: 5
+  jumpForce: 7
   groundCheckRadius: 0.25
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
